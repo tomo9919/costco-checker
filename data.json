@@ -4869,10 +4869,10 @@
       "name": "ブルボン アルフォート 798g (ミルクチョコレート・リッチミルクチョコレート)",
       "url": "https://www.costco.co.jp/Food-Beverage/Chocolate/Alfort-Chocolate-cookie-798g-MILK-RICH-MILK/p/74691",
       "regularPrice": 1398,
-      "salePrice": null,
-      "isSale": false,
-      "startDate": "",
-      "endDate": "",
+      "salePrice": 1118,
+      "isSale": true,
+      "startDate": "2026/11/29",
+      "endDate": "2026/11/29",
       "inStock": true
     },
     {
@@ -5335,7 +5335,7 @@
       "isSale": false,
       "startDate": "",
       "endDate": "",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "30664",
@@ -6255,10 +6255,10 @@
       "name": "ネスレ ゴールドブレンド エコ&システム ５パック",
       "url": "https://www.costco.co.jp/Subscription/NESCAFE-Gold-Blend-Eco-System-5-Pack/p/44233",
       "regularPrice": 5398,
-      "salePrice": null,
-      "isSale": false,
-      "startDate": "",
-      "endDate": "",
+      "salePrice": 4318,
+      "isSale": true,
+      "startDate": "2026/11/18",
+      "endDate": "2026/12/06",
       "inStock": true
     },
     {
@@ -7051,7 +7051,7 @@
       "isSale": false,
       "startDate": "",
       "endDate": "",
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "77336",
@@ -7889,7 +7889,7 @@
       "isSale": false,
       "startDate": "",
       "endDate": "",
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "572378",
@@ -10096,10 +10096,10 @@
       "name": "ネスレ ゴールドブレンド エコ&システム ５パック",
       "url": "https://www.costco.co.jp/Subscription/NESCAFE-Gold-Blend-Eco-System-5-Pack/p/44233",
       "regularPrice": 5398,
-      "salePrice": 4318,
-      "isSale": true,
-      "startDate": "2026/11/18",
-      "endDate": "2026/12/06",
+      "salePrice": null,
+      "isSale": false,
+      "startDate": "",
+      "endDate": "",
       "inStock": true
     },
     {
